@@ -1,7 +1,12 @@
 # Davy Andrade
 
 **Engenheiro de Software Full-Stack · IA Aplicada & P&D**  
-Rio de Janeiro, Brasil · [LinkedIn](https://www.linkedin.com/in/davy-andrade/) · [Portfólio](https://davyandrade-portfolio.netlify.app/) · [Email](mailto:davyandrade.dev@gmail.com) · [English](./README.md)
+Rio de Janeiro, Brasil
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/davy-andrade/)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-18181B?style=flat-square&logo=vercel&logoColor=white)](https://davyandrade-portfolio.netlify.app/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:davyandrade.dev@gmail.com)
+[![English](https://img.shields.io/badge/Lang-English-27272A?style=flat-square)](./README.md)
 
 Estudante de Análise e Desenvolvimento de Sistemas (FAETERJ-Rio) construindo interfaces de alta escala, arquiteturas serverless e produtos com IA aplicada entre P&D em saúde e engenharia de software.
 
