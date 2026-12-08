@@ -1,7 +1,12 @@
 # Davy Andrade
 
-**Full-Stack Software Engineer · Applied AI & R&D**  
-Rio de Janeiro, Brazil · [LinkedIn](https://www.linkedin.com/in/davy-andrade/) · [Portfolio](https://davyandrade-portfolio.netlify.app/) · [Email](mailto:davyandrade.dev@gmail.com) · [Português](./README.pt-BR.md)
+**Full-Stack Software Engineer · Applied AI & R&D**
+Rio de Janeiro, Brazil
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/davy-andrade/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-18181B?style=flat-square&logo=vercel&logoColor=white)](https://davyandrade-portfolio.netlify.app/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:davyandrade.dev@gmail.com)
+[![Português](https://img.shields.io/badge/Lang-Português-27272A?style=flat-square)](./README.pt-BR.md)
 
 Systems Analysis and Development undergraduate (FAETERJ-Rio) building high-scale web interfaces, serverless architectures, and applied AI products across healthcare R&D and software engineering.
 
