@@ -1,6 +1,6 @@
 # Davy Andrade
 
-**Full-Stack Software Engineer · Applied AI & R&D**
+**Full-Stack Software Engineer · Applied AI & R&D**  
 Rio de Janeiro, Brazil
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/davy-andrade/)
