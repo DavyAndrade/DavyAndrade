@@ -1,97 +1,24 @@
-<p align="center">
-  <a href="./README.md">🇺🇸 English</a> · 🇧🇷 <b>Português</b>
-</p>
+# Davy Andrade
 
-```text
-┌───────────────────────────────────────────────────────────────────────────────────────────────────────────┐
-│                                                                                                           │
-│     ██████╗  █████╗ ██╗   ██╗██╗   ██╗     █████╗ ███╗   ██╗██████╗ ██████╗  █████╗ ██████╗ ███████╗      │
-│     ██╔══██╗██╔══██╗██║   ██║╚██╗ ██╔╝    ██╔══██╗████╗  ██║██╔══██╗██╔══██╗██╔══██╗██╔══██╗██╔════╝      │
-│     ██║  ██║███████║██║   ██║ ╚████╔╝     ███████║██╔██╗ ██║██║  ██║██████╔╝███████║██║  ██║█████╗        │
-│     ██║  ██║██╔══██║╚██╗ ██╔╝  ╚██╔╝      ██╔══██║██║╚██╗██║██║  ██║██╔══██╗██╔══██║██║  ██║██╔══╝        │
-│     ██████╔╝██║  ██║ ╚████╔╝    ██║       ██║  ██║██║ ╚████║██████╔╝██║  ██║██║  ██║██████╔╝███████╗      │
-│     ╚═════╝ ╚═╝  ╚═╝  ╚═══╝     ╚═╝       ╚═╝  ╚═╝╚═╝  ╚═══╝╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝╚═════╝ ╚══════╝      │
-│                                                                                                           │
-│  ███████╗██╗   ██╗██╗     ██╗     ███████╗████████╗ █████╗  ██████╗██╗  ██╗    ██████╗ ███████╗██╗   ██╗  │
-│  ██╔════╝██║   ██║██║     ██║     ██╔════╝╚══██╔══╝██╔══██╗██╔════╝██║ ██╔╝    ██╔══██╗██╔════╝██║   ██║  │
-│  █████╗  ██║   ██║██║     ██║     ███████╗   ██║   ███████║██║     █████╔╝     ██║  ██║█████╗  ██║   ██║  │
-│  ██╔══╝  ██║   ██║██║     ██║     ╚════██║   ██║   ██╔══██║██║     ██╔═██╗     ██║  ██║██╔══╝  ╚██╗ ██╔╝  │
-│  ██║     ╚██████╔╝███████╗███████╗███████║   ██║   ██║  ██║╚██████╗██║  ██╗    ██████╔╝███████╗ ╚████╔╝   │
-│  ╚═╝      ╚═════╝ ╚══════╝╚══════╝╚══════╝   ╚═╝   ╚═╝  ╚═╝ ╚═════╝╚═╝  ╚═╝    ╚═════╝ ╚══════╝  ╚═══╝    │
-│                                                                                                           │
-└───────────────────────────────────────────────────────────────────────────────────────────────────────────┘
-```
+**Engenheiro de Software Full-Stack · IA Aplicada & P&D**  
+Rio de Janeiro, Brasil · [LinkedIn](https://www.linkedin.com/in/davy-andrade/) · [Portfólio](https://davyandrade-portfolio.netlify.app/) · [Email](mailto:davyandrade.dev@gmail.com) · [English](./README.md)
 
-###
+Estudante de Análise e Desenvolvimento de Sistemas (FAETERJ-Rio) construindo interfaces de alta escala, arquiteturas serverless e produtos com IA aplicada entre P&D em saúde e engenharia de software.
 
-<p align="center">
-  <b>Engenheiro de Software Full-Stack</b> atuando na interseção entre <b>Engenharia Full-Stack</b>, <b>Pesquisa &amp; Desenvolvimento (P&amp;D)</b> (Fiocruz PROCC/LACIFF, FuzzyLab, CrowLab) e <b>IA Aplicada</b> (Google Gemini, Structured Outputs, orquestração de agentes via Maestri). Estudante de Análise e Desenvolvimento de Sistemas na FAETERJ-Rio.
-</p>
-<p align="center">📍 Rio de Janeiro, Brasil · 🎮 Entusiasta de Games &amp; RPG</p>
+## Experiência
+- **Fiocruz (PROCC / LACIFF)** — Frontend de genômica clínica (`VarSUS`) suportando 100k+ variantes com TanStack Virtual, parsing de VCF, uploads TUS em chunks, sincronização SSE e testes Vitest/Playwright E2E.
+- **Squad CrowLab** — Full-Stack no `CrowManager` (Hono v4 serverless, Bun, Drizzle, TursoDB, React 19, >80% cobertura Vitest) e Frontend Lead em interfaces desktop/P2P (`N.E.T.T`, `BeCord`, `Lumen`).
+- **FuzzyLab** — Frontend & Mobile (React 19, TypeScript, Three.js, Flutter) no `Ilitia App`, com redução de 40% no tempo de carregamento inicial.
+- **UFRJ (CENABIO)** — Frontend e integração com API de análise em microscopia eletrônica (`TelemicroIA`).
 
-###
+## Projetos em Destaque
+- **[Lumi](https://lumi-gen.vercel.app/)** — PWA gerador de ideias com IA usando Google Gemini (`responseSchema` JSON Schema), Vercel Serverless BFF, TursoDB, BYOK e cofre Zero-Knowledge (Argon2id + AES-256-GCM, 103 testes).
+- **[OctoManager](https://octomanager.vercel.app/)** — PWA offline-first para gestão de repositórios GitHub (Next.js 16, React 19, Bun, Auth.js v5, Octokit v5, TanStack Query/Table).
+- **AcessiSaúde-Audit** — Ferramenta de auditoria contínua de acessibilidade web WCAG 2.1 & LBI (Vitest, Playwright).
+- **TicTacToe Minimax** — Motor determinístico em Python 3 funcional puro (`@lru_cache`, 0 derrotas em 1M de simulações).
 
-<div align="center">
-  <a href="https://davyandrade-portfolio.netlify.app" target="_blank">
-    <img src="https://img.shields.io/badge/Portf%C3%B3lio-00aa00?style=for-the-badge&logo=googlechrome&logoColor=white" height="40" alt="portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/davy-andrade/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="40" alt="linkedin" />
-  </a>
-  <a href="mailto:davyandrade.dev@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="40" alt="gmail" />
-  </a>
-  <a href="https://discord.com/users/hallszin" target="_blank">
-    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" height="40" alt="discord" />
-  </a>
-</div>
-
-###
-
-<div align="center">
-  <img style="width:100%" src="https://capsule-render.vercel.app/api?type=soft&height=10&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&theme=tokyonight" />
-</div>
-
-###
-
-<h2 align="center">✨ Projetos em Destaque</h2>
-
-- 💡 **[Lumi](https://lumi-gen.vercel.app/)** — PWA gerador de ideias com IA (Google Gemini `responseSchema` / JSON Schema), BFF em Vercel Serverless, TursoDB, modelo BYOK e cofre Zero-Knowledge (Argon2id + AES-256-GCM), com 103 testes automatizados.
-- 🐙 **[OctoManager](https://octomanager.vercel.app/)** — PWA offline-first para gestão de repositórios GitHub em Next.js 16, React 19, Bun, Auth.js v5, Octokit v5, TanStack Query/Table e `@serwist/next`.
-- 📋 **CrowManager** *(Squad CrowLab)* — Plataforma Kanban serverless e gestão de projetos (Hono v4, Vercel, Bun, Drizzle ORM, TursoDB, React 19, Upstash Redis) com >80% de cobertura em 47 suítes Vitest e validação E2E via Maestri.
-- ♿ **AcessiSaúde-Audit** — Ferramenta de auditoria contínua de acessibilidade web (WCAG 2.1 e LBI) para portais públicos de saúde (Vitest e Playwright).
-- ❌⭕ **TicTacToe Minimax** — Motor determinístico em Python 3 funcional puro (`@lru_cache`) com 0 vitórias adversárias em 1.000.000 de partidas simuladas.
-
-###
-
-<div align="center">
-  <img style="width:100%" src="https://capsule-render.vercel.app/api?type=soft&height=10&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&theme=tokyonight" />
-</div>
-
-###
-
-<h2 align="center">🚀 Tecnologias &amp; Ferramentas</h2>
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,python,dart,react,nextjs,svelte,vue,flutter,tailwind,nodejs,bun,django,postgres,sqlite,supabase,prisma,redis,vite,vitest,docker,git,github,githubactions,linux,vercel,figma&perline=9" alt="tech stack" />
-</div>
-
-###
-
-<div align="center">
-  <img style="width:100%" src="https://capsule-render.vercel.app/api?type=soft&height=10&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&theme=tokyonight" />
-</div>
-
-###
-
-<h2 align="center">📊 Minha Atividade</h2>
-
-<br clear="both">
-
-<div align="center">
-  <div>
-    <img src="https://github-readme-stats.vercel.app/api?username=DavyAndrade&show_icons=true&theme=github_dark" alt="GitHub Stats" height="165">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DavyAndrade&layout=compact&theme=github_dark&hide=c,jupyter%20notebook,java,portugol" alt="Most Used Languages" height="165">
-  </div>
-  <br />
-</div>
+## Stack
+- **Linguagens:** TypeScript, JavaScript, Python, Dart, SQL
+- **Front-end & Mobile:** React 19, Next.js, Flutter, Svelte 5, Tailwind CSS, TanStack Query/Table/Virtual, Three.js
+- **Back-end & Dados:** Hono, Node.js, Bun, Django 5, Vercel Serverless, Supabase, Prisma, Drizzle, PostgreSQL, Turso, Redis
+- **IA & Testes:** Google Gemini API, Structured Outputs, Maestri, MCP, Vitest, Playwright, Docker, GitHub Actions
